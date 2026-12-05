@@ -1,0 +1,72 @@
+﻿title,true_sentiment,vader_label,vader
+Have you guys heard about the machine learning algorithms counting and averaging? (Ad by the app 'Sleep Cycle' on Google Play Store),neutral,positive,0.34
+Anyone know of a free place for a list of prompt suggestions to use with chat gpt?,neutral,positive,0.5106
+"Could anyone help me make sense of this forEach signature? default void forEach​(BiConsumer<? super K,​? super V> action)",neutral,positive,0.9009
+[c++] Stuck with OOP assignment.,neutral,negative,-0.25
+Have any of you successfully married Graph database with NLP?,neutral,positive,0.4939
+Complete Data Science Roadmap from noob to expert.,neutral,negative,-0.0516
+"""Where Innovation Meets the Law"" - Cooley is going to offer even $400k for new Director of Data Science",neutral,positive,0.3818
+Thoughts on job security for programming?,neutral,positive,0.34
+is creating a low latency kernel bypass framework  doable and worth it as my masters graduation project?,neutral,positive,0.25
+What would you do differently in your first week/ month at a new job if you had the chance to start over?,neutral,positive,0.25
+Is economics a good degree if I want a career in data science?,neutral,positive,0.4939
+How To Think Like A Programmer,neutral,positive,0.3612
+"In python , when do we use tuples and when do we use list ? does tuple add any value ?",neutral,positive,0.4137
+"Which are good HTML, CSS and JavaScript books for a beginner?",neutral,positive,0.4404
+Good ressources to learn R,neutral,positive,0.4404
+[python] How do I return a value as soon as it is available?,neutral,positive,0.34
+Need help on displaying user input on TornadoFX/Kotlin,neutral,positive,0.4019
+Career Guidance for a fresh out of school DS,neutral,positive,0.3182
+I shared my code once and I have to drop out.,neutral,positive,0.0772
+Trying to create a layered image based on selections from a dropdown menu.,neutral,positive,0.2732
+"This Rock, Paper, Scissor mini-game works, but I'm sure it can be done better. Where can I improve?",neutral,positive,0.8922
+"Google Cloud Introduces Skills Challenge, Offering Free Training On AI, Data Analytics & More",neutral,positive,0.5574
+What are some of real-world problems that requires data to solve?,neutral,negative,-0.2263
+Need help understanding for loop mistake,negative,positive,0.0772
+"Please, I need guidance",neutral,positive,0.3182
+Is there a good app or website for online tutoring?,neutral,positive,0.4404
+Career help,neutral,positive,0.4019
+Help me become a data analyst,neutral,positive,0.4019
+What would the path from Data Science to Cybersecurity look like?,neutral,positive,0.3612
+Does Spark 3's AQE solve having to manually set default.Parallelism & sql.shuffle during an autoscaling event?,neutral,positive,0.4019
+Is it difficult to become a Data Scientist?,neutral,negative,-0.3612
+Is it better to use python/perl/ruby/etc over bash?,neutral,positive,0.4404
+"Been a professional programmer for many years (low-level, systems stuff) and a decent bit of competitive programming. I'd like to find other ways to casually relax and code, preferably through gaming.",neutral,positive,0.7783
+Help,neutral,positive,0.4019
+Best jobs while learning programming?,neutral,positive,0.6369
+"Working data scientists/analysts - What tools do you use and more importantly, which data vendors and social listening services?",neutral,positive,0.3804
+Interested Newbie,neutral,positive,0.4019
+Effective Method for Finding Common Colleges in Two Excel Sheets Despite Inconsistent Formatting,neutral,positive,0.7269
+How to write a python code to search and hide or remove an html element( a div with specific text inside multiple nested div)?,neutral,negative,-0.1779
+Best programming language for me,neutral,positive,0.6369
+Pivoting from Auto Sales to Data Analytics: Is My Learning Path Solid?,neutral,positive,0.1531
+Current computer vision job market and transitioning into data roles,neutral,positive,0.25
+"Are there people who professionally help others move into data science careers (consultant consultants)? I'm interested in moving from academia into DS, potentially.",neutral,positive,0.6597
+What's the best course/s on Udemy to get a job?,neutral,positive,0.6369
+"Please help, i am at reddits mercy, would like to move on from this issue.",negative,positive,0.8402
+Polynomial Features Sklearn using negative degree,neutral,negative,-0.5719
+How bad a idea is it to use panel data for traditional predictive model training?,neutral,negative,-0.5423
+What are the technical interviews like for a Junior Web Dev position?,neutral,positive,0.3612
+How to make coding your passion.,neutral,positive,0.4588
+Learn about Server Sent Events and how to create them using Node JS and Express,neutral,positive,0.2732
+"If I want to implement some multithreading with my code, how could I do it ?",neutral,positive,0.0772
+Having trouble deciding on a masters program - CMU MADS vs. UChicago MSDS,neutral,negative,-0.4019
+Might be missing some programming foundations?,neutral,negative,-0.296
+Why hasn't there been a larger push to standardize csv?,negative,neutral,0.0
+"Learn to do Home Automation using Arduino, Smart Phone and JARVIS AI",neutral,positive,0.4019
+Please rate/suggest edits in my latest resume and guide me on what steps to take to ensure that I get placed in a decent DS role by the end of my undergraduation. Thank you in advance 🙂,neutral,positive,0.8445
+Is DS a good way to break into the finance/business world?,neutral,positive,0.4404
+I'd like to know your opnion,neutral,positive,0.3612
+Traditional wisdom was to master math and stats since they will never go obsolete while the technology changes around them. What is the analogous skill set that will stay relevant to A.I.(as A.I. displaces laborious quantitative tasks)?,neutral,positive,0.6472
+Gradient boosting to catch $4.6b in fraud,neutral,negative,-0.34
+Are there any discord servers/community for teachyourselfcs.com ?,neutral,negative,-0.4019
+Suggestions of good PC for a data analysts ?,neutral,positive,0.4404
+"Is a 7 month data science course worth it ? Tuition is £12,500 but doesn’t charge until you have a job in the relevant field. It’s a lot of money but I’m sure worth it in the long run",neutral,positive,0.6956
+How do I find an internship in data science/ ML? Help,neutral,positive,0.4019
+Which programming language for the first freelancing jobs?,neutral,positive,0.1027
+How would I go about making an typing overlay app for Windows to input special characters?,neutral,positive,0.4019
+Unclear spread operator example,neutral,negative,-0.25
+"Is it possible to learn/practice backend without learning front end (looking forward to learning Spring)? If yes, how?",neutral,positive,0.4696
+Java Spring Boot JPA problems with ManyToOne relation.,neutral,negative,-0.4019
+[React] Help with state/props for a project,neutral,positive,0.4019
+What are some good sources to learn what something is?,neutral,positive,0.4404
