@@ -1,0 +1,151 @@
+﻿id,subreddit,title,true_sentiment,bert_label
+six0bx,learnprogramming,What is exact definition of context manager in python?,neutral,neutral
+qy63o8,learnprogramming,Can Someone Tell Me What This Complicated Git Clone Does?,neutral,negative
+17nbn2j,datascience,"I have data in AWS redshift, how to do recommendation engine and market basket analysis on it ? Without Deployment, just model building .",neutral,neutral
+1c5fvw4,learnprogramming,Are you a self-taught Software Dev? What language did you learn? What is your experience like?,neutral,neutral
+oefl09,learnprogramming,Where to start for a person interested in programming?,neutral,neutral
+17vr06c,datascience,Best laptop to work on ai and ml,positive,positive
+14guskt,datascience,The best/most interesting industry you worked in,positive,positive
+odn32v,learnprogramming,"Databases: defaulted false fields in your database. Do you use ""0"" or ""NULL""?",neutral,negative
+mioc9f,learnprogramming,Not able to use a mathematical comparison in an if statement (Python),neutral,negative
+uho9n0,learnprogramming,Things I Wish All Junior Developers Knew,neutral,neutral
+10s1cp9,learnprogramming,Another absolute beginner question,neutral,negative
+1c3djw5,learnprogramming,CS is hard for me,negative,negative
+ozrpy2,learnprogramming,i can't scan and print doubles help,negative,negative
+mmz8wg,learnprogramming,Started learning and it’s actually going well!,positive,positive
+q5sr84,learnprogramming,AI for Earth Monitoring - Online course,neutral,neutral
+r7cp51,learnprogramming,(node) My callback requires information that the calling function doesn't need to know about. How do I still pass that information?,negative,negative
+1bwahr8,learnprogramming,Calling all IT wizards!  From Textbooks to Teamwork: IT Student Seeks Real-World Experience,neutral,positive
+10fq7xo,learnprogramming,im following a turtorial for processing and arduino uno but when trying to run code it says i have a syntax problem in my void setup() i looked but there isnt anything wrong that i see,neutral,negative
+1787b9i,learnprogramming,Old technology and rare stack kills career path?,neutral,negative
+r2og3e,learnprogramming,An online Software Engineering apprenticeship,neutral,neutral
+1chhfsz,learnprogramming,"Not in ""tutorial hell"" but stuck in ""where do I even start"" hell",negative,negative
+yeggyu,learnprogramming,Programming language suggestions for someone really into music?,neutral,neutral
+13ckfqc,learnprogramming,Pluralsight 50% off,neutral,positive
+ptnke9,learnprogramming,Flutter and firebase app stream provider always returns null,negative,negative
+n32z9v,learnprogramming,"Hi fellow coders! I need a solution for my implementation of a 2D range tree. The thing is, whenever there are duplicate points in the input, the code runs into a stackoverflow error. Can anyone help me on this?",neutral,negative
+o3elc4,learnprogramming,"Coding mentally drains me of joy, and I don't have the patience to study for multiple years to be eligible for an entry job. Should I quit coding?",negative,negative
+1do8nay,learnprogramming,I can't comprehend how to solve programming problems.,negative,negative
+o7uf2y,learnprogramming,I'm feeling lost while learning to code in JavaScript,negative,negative
+103uwhx,learnprogramming,I am having issue with Beautiful Soup,negative,negative
+177ylis,learnprogramming,Poker Card Game Questions,neutral,neutral
+151kfeb,learnprogramming,Really enjoying programming!,positive,positive
+1557o0c,learnprogramming,"Need a career switch as a construction worker, but don't know how?",neutral,negative
+zsnyel,learnprogramming,Uploading CSV data quicker into Wordpress,neutral,neutral
+q06825,learnprogramming,Design problem,negative,negative
+1fvvije,learnprogramming,New Series: Mastering Chrome DevTools - Starting with the Elements Tab!,neutral,positive
+121n70f,learnprogramming,Any redemption stories?,neutral,neutral
+nb0js7,datascience,Hobby and specialty,neutral,neutral
+15niiom,datascience,"rico: rich content to HTML as easy as Doc(df, plot)",neutral,positive
+15gd4y1,learnprogramming,"PyFlo – A free, interactive guide to learning Python",neutral,positive
+149mok9,datascience,How bad the job market really is?,neutral,negative
+nkno6c,learnprogramming,Does the language really matter ? Please help me decide on what bootcamp,neutral,neutral
+uyt0tq,learnprogramming,is R hard to learn,negative,negative
+nvk2sx,learnprogramming,Two days ago I downloaded Python and Pycharm and have begun following along on YouTube tutorials but I feel I learn best if I had some real world projects to mess around with. Where can I find such a thing?,neutral,positive
+l47c7i,learnprogramming,How to prevent my db from getting filled with spam?,neutral,negative
+qb7wcm,learnprogramming,"Hi All, I'm looking for beginner Java projects with source code....",neutral,neutral
+thgm6j,learnprogramming,Python - why can't you assign a value to a variable like this?,negative,negative
+x0zd16,learnprogramming,Fear of old tutorials/information,negative,negative
+yq9t8k,learnprogramming,Most Valuable resources/techniques/lessons that improved your debugging?,neutral,positive
+nm6tx0,datascience,Eight important recommendations to enhance the data analytics framework,neutral,positive
+1cbfiw5,learnprogramming,Should I take a data structures course?,neutral,neutral
+ogo1v8,learnprogramming,Venting: It’s getting too hard 😢,negative,negative
+l2rzmk,learnprogramming,"Got my first O(n) solution without having to look up anything! Stay focused, USE YOUR DEBUGGER",positive,positive
+1532sly,learnprogramming,Why Bother?,neutral,neutral
+qf78m2,learnprogramming,Resource request: where can I find notes about optimizing my code?,neutral,neutral
+1gzql93,learnprogramming,chatGPT's actually kinda good explanation of APIs,positive,positive
+1gk6gx4,learnprogramming,Started learning C# and built YtMusic-RPC – now you can show YouTube Music in Discord!,positive,positive
+lrzs49,learnprogramming,"Are you TIRED of feeling COMPLETELY LOST, STUCK or OVERWHELMED on your journey into a web development career? Want some guidance?",positive,negative
+ppn8oi,learnprogramming,Learning to code might be good for your career even if you don't get a job doing it.,positive,positive
+lqzyey,learnprogramming,Opposite of NOT gate,negative,neutral
+1dohkw3,learnprogramming,Best Language/Framework for rapid web developement,neutral,positive
+ucxwz7,learnprogramming,Why do I keep getting malloc corrupted top size,negative,negative
+zh2m82,learnprogramming,Hanukkah of Data: Practice your data skills with 8 free data puzzles,neutral,positive
+zstqs3,learnprogramming,Can anyone show me how to very simply show an error invalid input message in python?,neutral,negative
+vq0u9j,learnprogramming,My journey to Microsoft!! Zero Leet Code Problems Solved :- Luck or hard work?,positive,positive
+1hmakhz,datascience,Leaving Senior DS role at BigCorp for DS Masters,neutral,neutral
+162t9pq,learnprogramming,Making a good impression at STEM fair,neutral,positive
+102y1b2,datascience,The Difference Between Machine Learning and Deep Learning,neutral,neutral
+1frrxbu,learnprogramming,The best GCC flags for production/development,positive,positive
+103d47r,learnprogramming,Is predict credit card fraud too easy for a third year project?,neutral,negative
+18f9q2p,learnprogramming,Is it okay for your code to be a little convoluted at first?,neutral,neutral
+tzh8e6,learnprogramming,Are we faking ourselves?,negative,neutral
+1bt2lhw,learnprogramming,Trouble with my C++ task related to arrays (the subject is DSA),neutral,negative
+wqt3yc,datascience,Good,positive,positive
+vpu6fo,learnprogramming,Nginx challenge not found in a Docker setup,negative,neutral
+1b2h5rk,learnprogramming,1976leetcode the int long conversion is very annoying ..i got last 2 testcase failing pls help,negative,negative
+mvbrol,learnprogramming,Homework #javacoding,neutral,neutral
+yfwuu9,learnprogramming,Offered to Interview for an Identity Access Management Engineer Do not Know how to Code,neutral,negative
+y14uvx,learnprogramming,Noob question. How to delete something from your page AND database?,neutral,neutral
+rycy52,learnprogramming,what i must start from to be great developer,positive,positive
+oj0aly,learnprogramming,I am learning backend/systems development in C but have no idea how to do personal projects relating to it because the skills are so niche.,negative,negative
+11y01ew,datascience,What is the name of this type of chart and ggplot implementation?,neutral,neutral
+z7vyhf,datascience,"Goodbye, Data Science",neutral,negative
+10f4dgm,learnprogramming,Making a standalone .exe with my python 'backend',neutral,neutral
+1c0nopd,learnprogramming,confused! need guidance!,negative,negative
+1arzwle,learnprogramming,Is an Oauth middle layer the way to go for me?,neutral,neutral
+pl3dpp,learnprogramming,"Sorry if this doesn't belong here but I'm trying to find the direct link to a Reddit video in the source code, so my Anatomy Teacher GF can show it to her students. I'm learning webdev and am kind of ashamed at how much I'm struggling to find the location of the mp4. Help?",neutral,negative
+17u87ig,learnprogramming,To women seeking to start their careers in IT/ tech,neutral,neutral
+sh0v8o,datascience,Best Data Science Bootcamps,positive,positive
+wccczn,learnprogramming,What are some good books on Computational Intelligence and Machine Learning,positive,neutral
+miwqe6,datascience,Help with job/career please. Any advice I would love! Tyvm,positive,positive
+lf5s7p,learnprogramming,Best Pagination Type for this Scenario,positive,positive
+w2tq4p,learnprogramming,How to get a good understanding of how the web works?,neutral,neutral
+1f5fydm,datascience,I need all your suggestions please:),neutral,positive
+18ast2x,learnprogramming,Good coding Twitch streamers to follow to become a better coder?,neutral,positive
+125ohmk,learnprogramming,How did sites like StumbleUpon have a nav bar at the top of the window after navigating to other sites?,neutral,neutral
+xoyord,learnprogramming,Most advanced code editor that's also lightweight?,neutral,positive
+mgo72i,learnprogramming,Best way of making a career into Data Science,positive,positive
+wavu93,learnprogramming,I want to learn to make a game in replit but idk anything,neutral,negative
+1divr7y,datascience,Help with SQL and data from Excel,neutral,neutral
+183i5rq,learnprogramming,"year 2, I'm finding trouble with coding and interview",negative,negative
+ufqjao,datascience,Very interested in entering the Data Science field for work. Considering taking a Data Science bootcamp and then to begin applying for jobs. what is your advice on this idea?,positive,positive
+u22g99,learnprogramming,"Best way to learn backtracking, divide and conquer, and greedy?",neutral,negative
+17b2pn8,learnprogramming,"Codewars answers are literally 20 times shorter than my attempts, should I quit? (you're welcome to laugh at me)",negative,negative
+yur7zv,datascience,Imputr release v.0.1.0 is finally here!,positive,positive
+vtezel,learnprogramming,Hey! So my dumbahh forgot to cancel my free Mimo subscription so now I have it for a year. How good is the app?,neutral,positive
+17gwibr,learnprogramming,Don't Miss This! Top Java Interview Questions | Mastering Java Interview Questions,positive,positive
+18m802y,learnprogramming,Am I being slow at learning?,neutral,negative
+zbbgdd,datascience,what DS courses can you suggest?,neutral,neutral
+v4ha3i,learnprogramming,"I started working FreeCodeCamp, but should I switch to TOP?",neutral,neutral
+14zfe57,learnprogramming,I just solved my first leetcode question,positive,positive
+15vb8wd,learnprogramming,Best advanced courses,positive,positive
+130m2fb,learnprogramming,"Posted below you will find a step by step process for using a couple different learning techniques hand in hand. These steps are the reason for my academic and vocational success. I can get anywhere I want in the world of code almost without effort, just because I have these muscle-memory-ed up now.",positive,positive
+yb5bgv,learnprogramming,I am confused why my function is returning undefined in NodeJS,negative,negative
+s38ik7,learnprogramming,Error with input on basic c program (beginner),negative,negative
+zuqme0,learnprogramming,How can working on random projects on your own be enough to land a job in tech? How do people find the motivation to work on random projects?,neutral,neutral
+t3x50j,learnprogramming,"I want to get started programming, where to start?",neutral,neutral
+qi1m2o,learnprogramming,Having a really hard time with a homework assignment. Intro to Prob Solving & C++.,negative,negative
+zhkr6d,learnprogramming,Why doesn’t this work?(C++),negative,negative
+1652y5k,learnprogramming,Problem with smptlib in python,negative,negative
+1afqcgt,learnprogramming,Where to start,negative,neutral
+o7z9nz,learnprogramming,I really need help,negative,negative
+1dofva0,learnprogramming,"At some point, JavaScript becomes indefensible",negative,negative
+16iryn7,datascience,Worth joining a diploma in data science program for name sake?,neutral,neutral
+1f0apwy,learnprogramming,Looking for freely available programming textbooks from legal sites,neutral,neutral
+tkfr8i,learnprogramming,How to be more motivated?,neutral,positive
+1bzw3uo,learnprogramming,I have minor programming skills and I feel stuck,negative,negative
+vn3gvb,learnprogramming,Why know SQL anyway?,neutral,negative
+z1f5z3,learnprogramming,Feeling scared about the job market (USA),negative,negative
+1gxw4wa,learnprogramming,How Can I Grow as a Junior Web Developer? Advice Needed!,neutral,neutral
+11bl503,learnprogramming,Tutorial hell,negative,negative
+1fb7js7,learnprogramming,My product has exceeded the Vercel Hobby Plan limits. What should I do now?,neutral,negative
+pmy0cc,learnprogramming,"I'm really really lost on how to structure the CSS in my React project. I feel like I should make a css file for every component, but some of them are just one class. But putting them all in one file seems like a terrible idea? Help?",negative,negative
+13105ot,datascience,Poster I created for a middle school career fair,negative,neutral
+1dvhqbu,datascience,Gave ML framework Codesignal Test and beyond devastated!,negative,negative
+t5w5xm,learnprogramming,Looking For Bootcamp To Attend,neutral,neutral
+oqhx54,learnprogramming,Getting Internal Server Error Need help,negative,negative
+1ej9htf,learnprogramming,Text Editors Kind of Confuse Me,negative,negative
+17uzhko,datascience,Work advice - avoiding a meeting as the only SME,neutral,neutral
+sz09sp,learnprogramming,"I'm struggling with programming but it's love and hate, feels good but also mentally draining",negative,negative
+xvqcsk,learnprogramming,Why is it said that interpreted languages help you catch errors earlier?,neutral,negative
+1djjb54,datascience,good podcasts for data science,positive,positive
+102cxv1,learnprogramming,Basic C++ question,neutral,neutral
+1cd7pe9,learnprogramming,"Continue CS50-W project, start The Odin Project, or do something else?",neutral,neutral
+1h5psj8,learnprogramming,Is freelancing dead ? Feeling Nervous about starting as a web developer,negative,negative
+17dtw9x,learnprogramming,What type of projects i should do to learn them better,neutral,neutral
+n6ykzk,learnprogramming,Scared of the competition since a lot of people already had experience before college,negative,negative
+1h4rzhi,datascience,NEED A MENTOR ASAP!!!!!!,neutral,positive
+x3dn55,learnprogramming,Where can I learn Jira and other such tools on my own?,neutral,neutral
+s3p7og,learnprogramming,What on earth does it mean to 'learn' a programming language?/What do people mean when they say e.g. 'Python is easy to learn'?,neutral,neutral
+mi88ee,learnprogramming,Are there any contiguous blocks of memory in C# not allocated on the heap?,neutral,neutral
