@@ -1,0 +1,30 @@
+=== 1. Completeness ===
+                  months_with_posts (of 48)  ...  max_per_month
+subreddit                                    ...               
+datascience                              48  ...           1853
+learnprogramming                         48  ...           5687
+
+[2 rows x 4 columns]
+                  has_body_%  removed_%
+subreddit                              
+datascience             32.9       63.7
+learnprogramming        77.5       23.0
+posts with flair, %: {'datascience': 99.8, 'learnprogramming': 28.8}
+
+=== 2. Homogeneity (chi-square test of independence) ===
+Year distribution differs between communities: chi2=4,177.6 df=3 p=0 Cramer's V=0.126
+datascience: share of posts with text differs across years: chi2=8,163.0 df=3 p=0 Cramer's V=0.347
+datascience: share of removed posts differs across years: chi2=9,472.9 df=3 p=0 Cramer's V=0.373
+learnprogramming: share of posts with text differs across years: chi2=9,788.0 df=3 p=0 Cramer's V=0.223
+learnprogramming: share of removed posts differs across years: chi2=8,671.3 df=3 p=0 Cramer's V=0.210
+
+=== 3. Representativeness of manually labeled samples (year distribution vs population, chi-square goodness of fit) ===
+tech dev (249)           datascience       n=124 chi2= 3.52 p=0.32
+tech dev (249)           learnprogramming  n=125 chi2= 3.57 p=0.31
+tech test 1 (100)        datascience       n= 50 chi2= 8.35 p=0.04
+tech test 1 (100)        learnprogramming  n= 50 chi2= 2.35 p=0.50
+tech test 2 (100)        datascience       n= 50 chi2= 3.79 p=0.29
+tech test 2 (100)        learnprogramming  n= 50 chi2= 0.44 p=0.93
+sentiment random (200)   datascience       n=100 chi2= 0.40 p=0.94
+sentiment random (200)   learnprogramming  n=100 chi2= 1.08 p=0.78
+p > 0.05: no evidence that the sample's year structure differs from the population

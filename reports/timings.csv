@@ -1,0 +1,9 @@
+stage,script,seconds
+Очистка данных,src/clean_data.py,37.1
+Разведочный анализ,src/eda.py,22.1
+Классификация по технологиям,src/classify_tech.py,7.5
+Тренды по технологиям,src/trends_tech.py,3.6
+Тональность VADER,src/sentiment_vader.py,14.1
+Тональность VADER-2,src/sentiment_vader2.py,12.1
+Слияние с трансформером,src/merge_transformer.py,2.5
+Тренды тональности,src/trends_sentiment.py,3.7
